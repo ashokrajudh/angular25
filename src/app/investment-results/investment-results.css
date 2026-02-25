@@ -1,0 +1,51 @@
+.center {
+  text-align: center;
+  margin-top: 2rem;
+}
+
+/* Center the table */
+table {
+  width: 90%;
+  max-width: 60rem;
+  margin: 2rem auto;
+  border-collapse: collapse;
+  background-color: #2f7d67;
+  color: #e6fff7;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+/* Table header */
+thead {
+  background-color: #1f5c4c;
+}
+
+th {
+  padding: 1rem;
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  letter-spacing: 1px;
+}
+
+/* Table body cells */
+td {
+  padding: 0.75rem 1rem;
+}
+
+/* Center numbers */
+th,
+td {
+  text-align: center;
+}
+
+/* Zebra striping */
+tbody tr:nth-child(even) {
+  background-color: #357f69;
+}
+
+/* Hover effect */
+tbody tr:hover {
+  background-color: #3f9279;
+  transition: background-color 0.2s ease;
+}
